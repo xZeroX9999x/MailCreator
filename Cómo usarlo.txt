@@ -1,0 +1,5 @@
+mkdir email_creator && cd email_creator
+# Copia todos los archivos anteriores dentro
+pip install -r requirements.txt
+python main.py          # crea las cuentas
+python zip_project.py   # empaqueta todo en email_creator.zip
